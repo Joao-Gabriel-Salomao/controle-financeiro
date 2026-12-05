@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Controle Financeiro</title>
+</head>
+<body>
+
+    <h1>Bem-vindo ao Controle Financeiro!</h1>
+
+    <p>Você está autenticado.</p>
+
+    <form method="post" action="{% url 'logout' %}">
+        {% csrf_token %}
+        <button type="submit">Sair da conta</button>
+    </form>
+
+</body>
+</html>

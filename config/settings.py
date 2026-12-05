@@ -39,6 +39,8 @@ TIME_ZONE = "America/Campo_Grande"
 USE_I18N = True
 USE_TZ = True
 
+AUTH_USER_MODEL = "usuarios.Usuario" #"Quando alguma parte do Django precisar trabalhar com usuários, utilize o modelo Usuario do aplicativo usuarios."
+
 
 # Application definition
 
@@ -140,3 +142,9 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+
+LOGIN_URL = '/auth/login/'
+
+LOGIN_REDIRECT_URL = '/admin/'
+
+LOGOUT_REDIRECT_URL = '/auth/home/'
