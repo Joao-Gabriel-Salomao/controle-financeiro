@@ -10,9 +10,9 @@
     <h1>Entrar no sistema</h1>
 
     <form method="post">
-        {% csrf_token %} //Protege o formulário contra ataques CSRF
+        {% csrf_token %} {# protege contra CSRF #}
         
-        {{ form.as_p }} //O Django renderiza os campos do formulário da AuthenticationForm.
+        {{ form.as_p }} {# O Django renderiza os campos do formulário da AuthenticationForm #}
         <button type="submit">Entrar</button>
     </form>
 
