@@ -11,6 +11,9 @@
 
     <p>Você está autenticado.</p>
 
+    <a href="{% url 'listar_contas' %}">Minhas contas</a>
+
+
     <form method="post" action="{% url 'logout' %}">
         {% csrf_token %}
         <button type="submit">Sair da conta</button>
